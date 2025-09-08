@@ -36,22 +36,23 @@ const Home = () => {
   }
   return (
     <div className="relative">
-      <Helmet>
+	<Helmet>
         <title>
           Watch Anime Online, Free Anime Streaming Online on watanuki Anime
           Website
         </title>
         <meta
           name="description"
-          content=" watanuki to is a free no ads anime site to watch free anime. Online anime streaming at watanuki with DUB, SUB in HD watanuki.shop."
+          content="Sugoi Steam is a free anime site to watch free anime. A fork of watanuki."
         />
-        <meta property="og:title" content="home - watanuki" />
+        <meta property="og:title" content="home - sugoistream" />
       </Helmet>
       {isLoading ? (
         <Loader className="h-[100dvh]" />
       ) : (
-        <>
-          <HeroBanner slides={data?.data?.spotlight} />
+	  <div>
+	      <p className="pt-10"></p>
+	      <HeroBanner slides={data?.data?.spotlight} />
           <div className="xl:mx-10">
             <TrendingLayout data={data?.data?.trending} />
             <div className="grid mx-2 grid-cols-12 gap-4 my-5">
@@ -101,7 +102,7 @@ const Home = () => {
             </div>
             <Footer />
           </div>
-        </>
+        </div>
       )}
     </div>
   );

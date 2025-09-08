@@ -22,13 +22,14 @@ const Footer = () => {
       <AZ />
       <div className="desclaimer mt-5 mb-2 flex flex-col justify-center items-center">
         <p className="text-sm text-center text-gray-500">
-          Watanuki does not store any files on our server, <br /> we only linked
-          to the media which is hosted on 3rd party services.{" "}
+          SugoiStream does not store any files on our server, <br /> we only link
+          to files hosted on 3rd party servers.
+	  <br /> A highschool project of two students.<br />Based on <a href="https://github.com/yahyaMomin" className="text-blue-500">watanuki</a>.{" "}
         </p>
-        <p className="mt-4 text-gray-500">© watanuki All rights reserved.</p>
+        <p className="mt-4 text-gray-500">© SugoiStream All rights reserved.</p>
         <div className="btns flex justify-center my-2 items-center gap-2">
           <a
-            href="https://github.com/yahyaMomin"
+            href="https://github.com/halfafk"
             target="_blank"
             className="text-gray-500 hover:text-white text-2xl"
           >

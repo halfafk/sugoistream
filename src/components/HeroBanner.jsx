@@ -34,13 +34,13 @@ const HeroBanner = ({ slides }) => {
         slides.map((item) => (
           <SwiperSlide
             key={item.id}
-            className="relative h-full overflow-hidden bg-backGround"
+            className="relative h-full bg-backGround"
           >
             <div className="content w-full h-full">
               <div className="opacity-layer absolute left-0 md:left-[15%] xl:left-[30%] top-0 right-0 bottom-0 overflow-hidden">
                 <img
                   className="h-full w-full object-cover object-center"
-                  loading="lazy"
+                  loading="full"
                   alt={item.title}
                   src={item.poster}
                 />
@@ -51,7 +51,7 @@ const HeroBanner = ({ slides }) => {
                 </div>
                 <div
                   title={item.title}
-                  className=" title text-lg md:text-2xl xl:text-5xl font-bold mb-6 line-clamp-2"
+                  className=" title text-lg md:text-2xl xl:text-5xl font-bold mb-6 line-clamp-2 truncate"
                 >
                   {item.title}
                 </div>

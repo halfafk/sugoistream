@@ -22,11 +22,11 @@ const Sidebar = () => {
     { name: "Dubbed Anime", link: "/animes/dubbed-anime" },
     { name: "Most Popular", link: "/animes/most-popular" },
     { name: "Top Airing", link: "/animes/top-airing" },
-    { name: "most favorite", link: "/animes/most-favorite" },
-    { name: "latest completed", link: "/animes/completed" },
-    { name: "recently added", link: "/animes/recently-added" },
-    { name: "recently updated", link: "/animes/recently-updated" },
-    { name: "top upcoming", link: "/animes/top-upcoming" },
+    { name: "Most Favorited", link: "/animes/most-favorite" },
+    { name: "Latest Completed", link: "/animes/completed" },
+    { name: "Recently Added", link: "/animes/recently-added" },
+    { name: "Recently Updated", link: "/animes/recently-updated" },
+    { name: "Top Upcoming", link: "/animes/top-upcoming" },
     { name: "A-Z List", link: "/animes/az-list/a" },
     { name: "Movies", link: "/animes/movie" },
     { name: "OVAs", link: "/animes/ova" },
@@ -45,7 +45,7 @@ const Sidebar = () => {
         onClick={sidebarHandler}
       >
         <FaAngleLeft />
-        <span>close menu</span>
+        <span>Close menu</span>
       </button>
       <ul className="py-4">
         {list.map((item) => (
@@ -57,7 +57,7 @@ const Sidebar = () => {
             <Link to={item.link}>{item.name}</Link>
           </li>
         ))}
-        <li className=" py-4 pl-2 text-base md:text-lg w-full">genres</li>
+        <li className=" py-4 pl-2 text-base md:text-lg w-full">Genres</li>
         <Genres
           event={sidebarHandler}
           className="w-1/2 my-2 pl-2 hover:opacity-[.7]"
